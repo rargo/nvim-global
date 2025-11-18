@@ -557,7 +557,7 @@ local function telescope_global_picker(option)
   }
 
   pickers
-    .new(_, {
+    .new({}, {
       prompt_title = option.picker_prompt,
       previewer = previewer,
       finder = finders.new_table {
